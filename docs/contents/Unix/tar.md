@@ -1,6 +1,6 @@
 ---
 create_date: 2026-06-29
-modificate_date: 2026-06-29
+modificate_date: 2026-11-30
 ---
 `tape archive`の略で、複数のファイルやディレクトリをまとめたアーカイブファイルを作成するコマンド。  
 アーカイブ自体には圧縮などはかかっていないが、[[gzip]]などで圧縮が可能。
@@ -12,6 +12,9 @@ tar + gzipで圧縮して退避する方法が取られることは多い。
 ```bash
 # hogeディレクトリをtarでアーカイブ→gzで圧縮する
 tar -czvf hoge.tar.gz hoge/
+
+# tar + gz で圧縮されたファイルを展開する
+tar -xzvf hoge.tar.gz
 ```
 
 * オプションは全部繋げられる（`-`で1つずつ指定は不要）
