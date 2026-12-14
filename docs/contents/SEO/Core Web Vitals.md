@@ -15,3 +15,7 @@ Googleによって策定された。
 
 自分のWebページがこれらの基準を満たしているかはSearchConsoleで確認できるほか、  
 開発中にもGoogleChromeのデベロッパーツールで確認可能。
+
+## 関連
+* Core Web VitalsではないがWeb Vitalの指標になっているもの
+    - [[TTFB]]
